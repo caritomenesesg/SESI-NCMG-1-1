@@ -105,6 +105,17 @@ section{padding:96px 0;position:relative}
 .card .cw .btn{margin-top:0}
 .pn{margin-top:30px;font-size:1rem;color:var(--mute);text-align:center}
 .pn a{color:var(--gold-d);border-bottom:1px solid var(--gold)}
+/* bonos */
+.bn{margin-top:46px;text-align:left;background:var(--ink);color:var(--cream);border:1px solid var(--gold);border-radius:3px;padding:44px 34px;position:relative}
+.bn .tag{left:34px}
+.bn h3{font-size:1.6rem;color:var(--cream)}
+.bn>p{color:var(--txt-l);margin-top:8px;font-size:1.05rem}
+.bn-g{display:grid;gap:14px;margin-top:28px}
+@media(min-width:760px){.bn-g{grid-template-columns:1fr 1fr}}
+.bi{border:1px solid rgba(176,141,87,.35);padding:22px 22px 22px 60px;position:relative;border-radius:2px}
+.bi:before{content:attr(data-n);position:absolute;left:20px;top:20px;width:28px;height:28px;border-radius:50%;background:var(--gold-g);color:var(--ink);font-weight:500;font-size:.85rem;display:flex;align-items:center;justify-content:center}
+.bi b{display:block;font-family:var(--serif);font-weight:500;font-size:1.15rem;color:var(--cream);margin-bottom:4px}
+.bi span{font-size:1rem;line-height:1.55;color:var(--txt-l)}
 /* testimonio */
 .tm{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(1.35rem,2.8vw,1.95rem);line-height:1.5;max-width:820px;color:var(--cream)}
 .tm-f{margin-top:26px;font-size:.9rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
@@ -156,7 +167,7 @@ footer a{color:var(--gold)}
       <div class="eyebrow">Sesiones 1:1 · Método CMG®</div>
       <h1>Entender no es lo mismo que <span class="gtext">cambiar.</span></h1>
       <p class="lead">Ya sabes cuál es tu patrón y aun así vuelves a repetirlo. Conmigo lo trabajas a la raíz, en sesiones individuales y sin juicios, para que lo que descubres se quede en tu vida.</p>
-      <div class="prices"><span class="pill"><b>697€</b> Pack de 4 sesiones</span><span class="pill"><b>197€</b> Sesión única</span></div>
+      <div class="prices"><span class="pill"><b>697€</b> Pack de 4 sesiones + 4 bonos</span><span class="pill"><b>197€</b> Sesión única</span></div>
       <div class="btns"><a class="btn" href="#reservar">Ver pack y sesión</a><a class="btn ghost" href="https://wa.link/jcqgoy" target="_blank" rel="noopener">Escríbeme por WhatsApp</a></div>
     </div>
     <div class="arch">
@@ -214,6 +225,7 @@ footer a{color:var(--gold)}
           <li>Herramientas concretas para aplicar entre sesión y sesión.</li>
           <li>Un espacio seguro, sin juicios y sin prisa.</li>
           <li>Un siguiente paso claro al terminar.</li>
+          <li><b style="font-weight:500;color:var(--gold)">Más 4 bonos incluidos,</b> con meditaciones personalizadas para ti.</li>
         </ul>
         <div class="cw"><a class="btn" href="https://wa.link/jcqgoy" target="_blank" rel="noopener">Quiero mi pack de 4 sesiones</a></div>
       </div>
@@ -227,6 +239,17 @@ footer a{color:var(--gold)}
           <li>Ideal para empezar y conocernos.</li>
         </ul>
         <div class="cw"><a class="btn line" href="https://wa.link/jcqgoy" target="_blank" rel="noopener">Reservar una sesión</a></div>
+      </div>
+    </div>
+    <div class="bn reveal">
+      <span class="tag">Incluido en el pack</span>
+      <h3>4 bonos para acompañarte entre sesiones</h3>
+      <p>Solo para quienes eligen el Pack Transformación 1:1.</p>
+      <div class="bn-g">
+        <div class="bi" data-n="1"><b>Meditaciones personalizadas</b><span>Meditaciones creadas para ti, según lo que vayamos trabajando en tus sesiones, para que sigas el proceso en casa con mi voz.</span></div>
+        <div class="bi" data-n="2"><b>Kit de herramientas</b><span>Ejercicio de 5 minutos para hablar con tu niña interior, 10 frases para decir no con cariño y la técnica de los 5 sentidos para volver al presente.</span></div>
+        <div class="bi" data-n="3"><b>Diario de gratitud</b><span>Para entrenar tu enfoque en lo que te hace bien mientras haces el proceso.</span></div>
+        <div class="bi" data-n="4"><b>Audio de activación energética</b><span>Un audio exclusivo para empezar tu día con intención y presencia.</span></div>
       </div>
     </div>
     <p class="pn reveal">Al elegir, te escribo por WhatsApp con el enlace de pago y coordinamos tu horario. ¿Quieres un proceso más largo? Conoce la <a href="https://mentoria.caritomeneses.com" target="_blank" rel="noopener">Mentoría CMG® de 6 semanas</a>.</p>
